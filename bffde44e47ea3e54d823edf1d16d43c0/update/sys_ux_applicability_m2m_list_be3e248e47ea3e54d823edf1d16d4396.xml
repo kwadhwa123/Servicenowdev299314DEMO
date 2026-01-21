@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="Servicenowdev299314 Audience">da3ee08e47ea3e54d823edf1d16d43ee</applicability>
+        <list display_value="All">3a3e248e47ea3e54d823edf1d16d4393</list>
+        <order>0</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>ZW</sys_created_by>
+        <sys_created_on>2026-01-21 08:07:57</sys_created_on>
+        <sys_id>be3e248e47ea3e54d823edf1d16d4396</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Servicenowdev299314" source="x_1536773_servic_0">bffde44e47ea3e54d823edf1d16d43c0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Servicenowdev299314">bffde44e47ea3e54d823edf1d16d43c0</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_be3e248e47ea3e54d823edf1d16d4396</sys_update_name>
+        <sys_updated_by>ZW</sys_updated_by>
+        <sys_updated_on>2026-01-21 08:07:57</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+</record_update>
